@@ -1,0 +1,29 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="comando de variaveis"/>
+        <attribute name="authors" value="I1D46B"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-03-18 02:03:41 "/>
+        <attribute name="created" value="STFENDZCO0VDRlA1MDdEMTI2MzYxOTsyMDI2LTAzLTE4OyIwMTo0ODozOSAiOzI0Mzg="/>
+        <attribute name="edited" value="STFENDZCO0VDRlA1MDdEMTI2MzYxOTsyMDI2LTAzLTE4OyIwMjowMzo0MSAiOzE7MjUzMQ=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="conta" type="Integer" array="False" size=""/>
+            <assign variable="conta" expression="0"/>
+            <output expression="&quot;digitar um valor&quot;" newline="True"/>
+            <input variable="conta"/>
+            <output expression="&quot;o valor digitado foi&quot;&amp; conta" newline="True"/>
+            <if expression="conta&lt;10">
+                <then>
+                    <output expression="&quot;ainda precisa de conta mais&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;contagem finalizada&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
